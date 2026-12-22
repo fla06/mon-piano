@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Mon piano</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#17171b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css"></head><body>
+<button id="mb" aria-label="Ouvrir le tiroir">☰</button><small id="st">Chargement du son…</small>
+<div id="tr"><div><button id="pl" aria-label="Lecture">▶</button><button id="cp">Cap</button></div><div id="zr"><button id="zp" aria-label="Étirer les notes">↕＋</button><button id="zm" aria-label="Réduire les notes">↕－</button></div><div id="zhr" style="display:none"><button id="zhp" aria-label="Élargir les touches">↔＋</button><button id="zhm" aria-label="Réduire les touches">↔－</button></div></div>
+<div id="sc"></div>
+<aside id="dr"><button id="bk">← Accueil</button><div class="r"><input id="mn" value="Ma musique" aria-label="Nom de la musique"><button id="gr" aria-label="Réglages">⚙</button></div>
+<div class="p" id="so" hidden>
+<div class="r">Tempo <button id="bm">−</button><span id="bp">90</span><button id="bq">+</button> BPM</div>
+<div class="r">Lecture <button id="vm">−</button><span id="vv">×1</span><button id="vp">+</button><button class="vq" data-v=".5">0,5</button><button class="vq" data-v=".75">0,75</button><button class="vq" data-v="1">1</button></div>
+<div class="r">Son <button class="sq" data-s="piano">Piano</button><button class="sq" data-s="violon">Violon</button></div>
+<div class="r">Notes par temps <button id="gm">−</button><span id="gv">1</span><button id="gp">+</button></div>
+<label><input type="checkbox" id="sn" checked>Son à la pose d’une note</label>
+<label><input type="checkbox" id="ss" checked>Son à la sélection d’une note</label>
+<label><input type="checkbox" id="nm">Noms des touches</label>
+<label><input type="checkbox" id="nn">Noms des notes</label>
+<label><input type="checkbox" id="dk" checked>Mode sombre</label>
+<div class="r" style="justify-content:space-between"><label><input type="checkbox" id="co" checked>Afficher les couleurs</label><button id="cc" aria-label="Choisir les couleurs">🎨</button></div>
+<div class="r">Hauteur du clavier <button id="khm">−</button><span id="khv">110</span><button id="khp">+</button></div>
+<label><input type="checkbox" id="zo" checked>Boutons de zoom vertical</label>
+<label><input type="checkbox" id="zhc">Boutons de zoom horizontal</label></div>
+<button id="pa">▶ Lire toutes les capsules</button><button id="cn">+ Nouvelle capsule</button><button id="dpn">Imprimer les capsules (PNG)</button><div id="cl"></div></aside>
+<div id="pm"><button id="pr">Renommer</button><button id="pd">Dupliquer</button><button id="pi">Ignorer</button><button id="px">Supprimer</button></div>
+<div id="cm"><div id="cb"><b>Couleurs des notes</b><div id="sw"></div>
+<div class="p" id="ed" hidden><span id="en"></span><input type="range" id="rh" min="0" max="359"><input type="range" id="rs" min="0" max="100"><input type="range" id="rl" min="8" max="92">
+<div class="r"><div class="pv" id="pa0">Avant</div><div class="pv" id="pa1">Après</div></div><button id="cok">OK</button></div>
+<button id="crs">Couleurs par défaut</button><button id="cfm">Fermer</button></div></div>
+<div id="tm"></div><div id="md"><div><p id="mq"></p><input id="mi" style="display:none" maxlength="40"><button id="m1"></button><button id="m2"></button><button id="m3">Annuler</button></div></div>
+<div id="hm"><div id="hb">Mon piano</div>
+<div id="hs"><button id="hn" aria-label="Nouvelle musique">＋</button><span style="flex:1"></span><button id="hq" aria-label="Rechercher">🔍</button><button id="hf" aria-label="Favoris">☆</button><button id="ho">récent</button><button id="hd" aria-label="Sens du tri">↓</button><button id="hg" aria-label="Options générales">⚙</button></div>
+<input id="hsr" placeholder="Rechercher par nom…" hidden><div id="hl"></div></div>
+<div id="go" hidden><div class="r"><b style="flex:1;font-size:18px">Options générales</b><button id="gx" aria-label="Fermer">✕</button></div>
+<b>Valeurs par défaut des nouvelles musiques</b>
+<div class="r">Tempo de base <button id="gtm">−</button><span id="gtv">90</span><button id="gtp">+</button> BPM</div>
+<div class="r">Notes par temps <button id="gnm">−</button><span id="gnv">1</span><button id="gnp">+</button></div>
+<label><input type="checkbox" id="gsn">Son à la pose d’une note</label>
+<label><input type="checkbox" id="gss">Son à la sélection d’une note</label>
+<div class="r" style="justify-content:space-between"><span>Couleurs des notes</span><button id="gc" aria-label="Couleurs par défaut">🎨</button></div>
+<b>Apparence (commune à toutes les musiques)</b>
+<label><input type="checkbox" id="gdk">Mode sombre</label>
+<b>Sauvegarde</b>
+<button id="gex">Exporter toutes les musiques</button><button id="gim">Importer des musiques</button>
+<small>Sons : Salamander Grand Piano © Alexander Holm (CC BY 3.0) ; violon FluidR3 © Frank Wen (licence MIT).</small></div>
+<input type="file" id="fj" accept=".json,application/json" hidden>
+<input type="file" id="fi" accept="image/*" hidden>
+<div id="mm"><button id="mf"></button><button id="mr">Renommer</button><button id="mg">Changer l’image</button><button id="mc">Dupliquer</button><button id="me">Exporter</button><button id="mp">Imprimer les capsules (PNG)</button><button id="mx">Supprimer</button></div>
+<canvas id="n"></canvas><canvas id="k"></canvas>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>
