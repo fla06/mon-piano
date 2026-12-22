@@ -1,0 +1,8 @@
+Sons de piano : Salamander Grand Piano V3 (Yamaha C5), par Alexander Holm.
+Licence Creative Commons Attribution 3.0 (CC BY 3.0) : https://creativecommons.org/licenses/by/3.0/
+Source : https://archive.org/details/SalamanderGrandPianoV3
+Modifications : une seule intensité, notes raccourcies à 8 s maximum avec fondu de fin, mono 44,1 kHz (OGG Vorbis).
+
+Sons de violon : FluidR3 GM SoundFont, Copyright (c) 2000-2002, 2008 Frank Wen, licence MIT.
+Échantillons extraits du dépôt midi-js-soundfonts (https://github.com/gleitz/midi-js-soundfonts).
+Modifications : 17 notes, 3 s, mono 44,1 kHz (OGG Vorbis), fondu de fin.
