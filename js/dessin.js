@@ -50,6 +50,7 @@ function drawN() {
   N.clearRect(0, 0, w, hN);
   N.lineWidth = 1;
   N.strokeStyle = C['--grid'];
+  N.globalAlpha = .5;
   for (let m = LO; m <= HI; m++)
     if (!isB(m)) {
       const x = Math.round(kx(m)[0]) + .5;
@@ -60,6 +61,7 @@ function drawN() {
         N.stroke()
       }
     }
+  N.globalAlpha = 1;
   for (let k = Math.ceil(t0 * sub); Y(k / sub) >= 0; k++) {
     const y = Math.round(Y(k / sub)) + .5;
     N.globalAlpha = k % sub ? .5 : 1;
@@ -68,7 +70,6 @@ function drawN() {
     N.lineTo(w, y);
     N.stroke()
   }
-  N.globalAlpha = 1;
   for (const n of notes) {
     const [a, b] = kx(n.m);
     if (b < 0 || a > w) continue;
