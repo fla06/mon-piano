@@ -84,11 +84,16 @@ function tone(m, dur, when) {
   src.start(when);
   const stop = () => {
     try {
-      const t = Math.max(ac.currentTime, when);
-      g.gain.cancelScheduledValues(t);
-      g.gain.setValueAtTime(g.gain.value, t);
-      g.gain.linearRampToValueAtTime(0, t + .25);
-      src.stop(t + .3)
+      const now = ac.currentTime;
+      if (when > now) {               // note pas encore commencée : on l'annule complètement
+        g.disconnect();
+        src.stop(now);
+        return
+      }
+      g.gain.cancelScheduledValues(now);   // note en cours : fondu de sortie rapide
+      g.gain.setValueAtTime(g.gain.value, now);
+      g.gain.linearRampToValueAtTime(0, now + .25);
+      src.stop(now + .3)
     } catch (e) {}
   };
   if (dur) {
