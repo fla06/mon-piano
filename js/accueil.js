@@ -28,6 +28,7 @@ function openMusic(m) {
   tg(false);
   layout();
   list();
+  if (caps.length) loadCap(caps.length - 1);   // ouvre la dernière capsule de la liste
   last = JSON.stringify(mstate())
 }
 
