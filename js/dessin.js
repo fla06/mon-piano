@@ -70,6 +70,7 @@ function drawN() {
     N.lineTo(w, y);
     N.stroke()
   }
+  N.globalAlpha = 1;          // remet l'opacité normale avant de dessiner les notes
   for (const n of notes) {
     const [a, b] = kx(n.m);
     if (b < 0 || a > w) continue;
